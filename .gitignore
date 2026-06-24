@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (souvent trop lourds pour Git)
+*.npy
+*.csv
+
+# VS Code / IDE
+.vscode/
+.idea/
