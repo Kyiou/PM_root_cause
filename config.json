@@ -1,0 +1,20 @@
+{
+    "data_generation": {
+        "num_samples": 2000,
+        "num_sensors": 1,
+        "time_steps": 200,
+        "fault_probability": 0.3,
+        "fault_aggressiveness_ratio": 3.0,
+        "seed": 42
+    },
+    "model": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "random_state": 42,
+        "test_size": 0.2
+    },
+    "paths": {
+        "data": "../data/test_dataset.npz"
+    }
+}
